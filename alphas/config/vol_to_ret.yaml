@@ -1,0 +1,114 @@
+alpha_name: 'vol_to_ret'
+alpha_calculator: 'vol_to_ret'
+configs:
+  zz9999_v3_1d_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - volume
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 1
+      window_ret: 5
+  zz9999_v3_1d_10d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - volume
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 1
+      window_ret: 10
+  zz9999_v3_1d_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - volume
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 1
+      window_ret: 20
+#  zz9999_1d:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 1
+#  zz9999_5d:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 5
+#  zz9999_10d:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 10
+#  zz9999_1d_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 1
+#  zz9999_5d_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 5
+#  zz9999_10d_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - volume
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 10

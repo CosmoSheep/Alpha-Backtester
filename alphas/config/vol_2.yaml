@@ -1,0 +1,51 @@
+alpha_name: 'volatility_2'
+alpha_calculator: 'volatility_2'
+configs:
+#  60d5d_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window_short: 5
+#      window_long: 60
+#  120d5d_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window_short: 5
+#      window_long: 120
+#  250d5d_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window_short: 5
+#      window_long: 250
+  120d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 10
+      window_long: 120

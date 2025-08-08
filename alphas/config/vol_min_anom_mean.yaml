@@ -1,0 +1,84 @@
+alpha_name: 'vol_min_anom'
+alpha_calculator: 'alpha_mean'
+configs:
+  mean_zscore_5d:
+    start_date: '2018-01-09'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/mean_zscore/zz9999'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+#  mean_zscore_20d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/mean_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+#  median_zscore_20d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/median_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+#  median_zscore_5d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/median_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 5
+#  log_mean_zscore_20d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/log_mean_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+#  log_mean_zscore_5d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/log_mean_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 5
+#  log_mean_zscore_20d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/log_mean_zscore/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+#  quantile_median_5d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/quantile_median/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 5
+#  quantile_median_20d:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_min_anom/quantile_median/zz9999'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20

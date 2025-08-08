@@ -1,0 +1,1455 @@
+alpha_name: volatility_2
+alpha_calculator: volatility_2
+configs:
+  100d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 100
+  110d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 110
+  120d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 120
+  130d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 130
+  140d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 140
+  150d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 150
+  160d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 160
+  170d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 170
+  180d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 180
+  190d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 190
+  200d5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 5
+      window_long: 200
+  100d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 100
+  110d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 110
+  120d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 120
+  130d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 130
+  140d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 140
+  150d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 150
+  160d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 160
+  170d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 170
+  180d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 180
+  190d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 190
+  200d6d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 6
+      window_long: 200
+  100d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 100
+  110d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 110
+  120d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 120
+  130d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 130
+  140d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 140
+  150d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 150
+  160d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 160
+  170d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 170
+  180d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 180
+  190d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 190
+  200d7d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 7
+      window_long: 200
+  100d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 100
+  110d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 110
+  120d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 120
+  130d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 130
+  140d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 140
+  150d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 150
+  160d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 160
+  170d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 170
+  180d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 180
+  190d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 190
+  200d8d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 8
+      window_long: 200
+  100d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 100
+  110d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 110
+  120d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 120
+  130d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 130
+  140d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 140
+  150d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 150
+  160d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 160
+  170d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 170
+  180d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 180
+  190d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 190
+  200d9d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 9
+      window_long: 200
+  100d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 100
+  110d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 110
+  120d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 120
+  130d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 130
+  140d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 140
+  150d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 150
+  160d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 160
+  170d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 170
+  180d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 180
+  190d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 190
+  200d10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 10
+      window_long: 200
+  100d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 100
+  110d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 110
+  120d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 120
+  130d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 130
+  140d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 140
+  150d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 150
+  160d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 160
+  170d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 170
+  180d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 180
+  190d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 190
+  200d11d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 11
+      window_long: 200
+  100d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 100
+  110d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 110
+  120d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 120
+  130d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 130
+  140d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 140
+  150d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 150
+  160d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 160
+  170d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 170
+  180d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 180
+  190d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 190
+  200d12d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 12
+      window_long: 200
+  100d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 100
+  110d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 110
+  120d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 120
+  130d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 130
+  140d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 140
+  150d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 150
+  160d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 160
+  170d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 170
+  180d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 180
+  190d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 190
+  200d13d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 13
+      window_long: 200
+  100d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 100
+  110d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 110
+  120d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 120
+  130d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 130
+  140d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 140
+  150d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 150
+  160d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 160
+  170d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 170
+  180d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 180
+  190d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 190
+  200d14d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 14
+      window_long: 200
+  100d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 100
+  110d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 110
+  120d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 120
+  130d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 130
+  140d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 140
+  150d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 150
+  160d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 160
+  170d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 170
+  180d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 180
+  190d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 190
+  200d15d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      - close
+      other: null
+    univ: zz9999
+    weight_converter: rank_demean
+    params:
+      window_short: 15
+      window_long: 200

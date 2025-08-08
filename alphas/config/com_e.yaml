@@ -1,0 +1,29 @@
+alpha_name: 'com_e'
+minute_alpha: False
+alpha_calculator: 'com_e'
+configs:
+  zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+  Gdy_Gux:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    xname: 'Gu'
+    yname: 'Gd'
+    params:
+  Guy_Gdx:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    xname: 'Gd'
+    yname: 'Gu'
+    params:

@@ -1,0 +1,37 @@
+alpha_name: 'Gu_mean'
+minute_alpha: False
+alpha_calculator: 'Gu_mean'
+configs:
+#  zz9999_v1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  zz9999_20d:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+#  zz9999_Gd_20d:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window: 20
+  zz9999_GdMGu_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+#    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20

@@ -1,0 +1,63 @@
+alpha_name: 'turnover_short_long'
+alpha_calculator: 'turnover_short_long'
+configs:
+  zz9999_1d_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 1
+      window_long: 5
+  zz9999_1d_10d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 1
+      window_long: 10
+  zz9999_1d_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 1
+      window_long: 20
+  zz9999_5d_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 5
+      window_long: 20
+  zz9999_5d_50d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_short: 5
+      window_long: 50

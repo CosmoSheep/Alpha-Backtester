@@ -1,0 +1,28 @@
+alpha_name: 'lsvp'
+minute_alpha: True
+alpha_calculator: 'lsvp'
+configs:
+#  fiducial:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  nlst_ret:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: False
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+  itd_ret_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:

@@ -1,0 +1,20 @@
+alpha_name: 'skew_time_wt'
+minute_alpha: True
+alpha_calculator: 'skew_time_wt'
+configs:
+#  zz9999_v1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+  zz9999_v2:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:

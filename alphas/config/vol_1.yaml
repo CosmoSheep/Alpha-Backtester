@@ -1,0 +1,36 @@
+alpha_name: 'volatility_1'
+alpha_calculator: 'volatility_1'
+configs:
+  60d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 60
+  120d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 120
+  10d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window_vol: 10

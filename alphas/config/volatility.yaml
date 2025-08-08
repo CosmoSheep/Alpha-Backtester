@@ -1,0 +1,91 @@
+alpha_name: 'volatility'
+alpha_calculator: 'volatility'
+configs:
+  v1_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+        - volume
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+#  v1_zz9999_20d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window: 20
+#  v1_zz9999_50d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window: 50
+#  v2_zz9999_5d1d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window_vol: 5
+#        window_ret: 1
+#  v2_zz9999_5d5d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window_vol: 5
+#        window_ret: 5
+#  v3_zz9999_5d1d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window_vol: 5
+#        window_ret: 1
+#  v4_zz9999_5d1d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - close
+#          - volume
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      params:
+#        window_vol: 5
+#        window_ret: 1

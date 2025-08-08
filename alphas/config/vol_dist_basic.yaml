@@ -1,0 +1,62 @@
+alpha_name: 'vol_dist_basic'
+minute_alpha: True
+alpha_calculator: 'vol_dist_basic'
+configs:
+#  mean:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    agg_func: 'mean'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  std:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    agg_func: 'std'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  skew:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    agg_func: 'std'
+#    input_fields: 'skew'
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  kurtosis:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    agg_func: 'kurtosis'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+  kurtosis_mean_score:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    agg_func: 'kurtosis'
+    flip_sign: True
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:
+#  kurtosis_rank:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    agg_func: 'kurtosis'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:

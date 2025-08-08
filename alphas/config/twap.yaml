@@ -1,0 +1,28 @@
+alpha_name: 'twap'
+alpha_calculator: 'twap'
+configs:
+  zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_wap:
+        - twap
+        - low
+        - high
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window = 1
+  zz9999_10d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_wap:
+        - twap
+        - low
+        - high
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 10
+

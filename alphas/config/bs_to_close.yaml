@@ -1,0 +1,44 @@
+alpha_name: 'bs_to_close'
+minute_alpha: True
+alpha_calculator: 'bs_to_close'
+configs:
+#  zz9999_v1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  buy:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  buy_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+  sell:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:
+#  sell_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:

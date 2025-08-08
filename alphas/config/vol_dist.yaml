@@ -1,0 +1,63 @@
+alpha_name: 'vol_dist'
+minute_alpha: True
+alpha_calculator: 'vol_dist'
+configs:
+# buy up volume
+  buy_up_volume:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    value: 'volume'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:
+# up volume
+#  up:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  up_turover:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'turover'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+
+#  down_turover:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'turover'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+# down volume
+#  down:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+#  down volume median quantile
+#  down_median_quantile:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:

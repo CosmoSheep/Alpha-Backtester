@@ -1,0 +1,37 @@
+alpha_name: 'combined_alpha'
+alpha_calculator: None
+configs:
+#  corr:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  general:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  general_rank:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  general_rank_mean:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+  general_ic_mean_wts:
+    flip_sign: True
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:

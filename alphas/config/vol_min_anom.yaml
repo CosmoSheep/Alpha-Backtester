@@ -1,0 +1,84 @@
+alpha_name: 'vol_min_anom'
+minute_alpha: True
+alpha_calculator: 'vol_min_anom'
+configs:
+#  mean:
+#    start_date: '2018-01-09'
+#    end_date: '2020-12-31'
+#    flip_sign: True
+#    no_limit: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1
+#  mean_pct:
+#    start_date: '2018-01-08'
+#    end_date: '2020-12-31'
+#    flip_sign: True
+#    no_limit: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1
+#  mean_zscore:
+#    start_date: '2018-01-08'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1
+#  median_zscore:
+#    start_date: '2018-01-08'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1
+#  quantile_median:
+#    start_date: '2018-01-08'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1
+#  log_mean_zscore:
+#    start_date: '2018-01-08'
+#    end_date: '2020-12-31'
+#    flip_sign: False
+#    input_fields:
+#      1min_agg:
+#        - volume
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      agg_func: mean
+#      lookback_window: 5
+#      mean_window: 1

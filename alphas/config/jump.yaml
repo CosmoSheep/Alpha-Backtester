@@ -1,0 +1,119 @@
+alpha_name: 'jump'
+alpha_calculator: 'jump'
+configs:
+#  v1_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - pre_close
+#        - open
+#        - close
+#        - volume
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    window: 1
+#  v1_zz1000:
+#  start_date: '2018-01-01'
+#  end_date: '2020-12-31'
+#  input_fields:
+#    1min_agg:
+#      - pre_close
+#      - open
+#      - close
+#      - volume
+#    other:
+#  univ: 'zz1000'
+#  weight_converter: 'rank_demean'
+#  v2_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - pre_close
+#        - open
+#        - close
+#        - volume
+#        - turover
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#  v2_zz500:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - pre_close
+#        - open
+#        - close
+#        - volume
+#        - turover
+#      other:
+#        - mkt_val
+#    univ: 'zz500'
+#    weight_converter: 'rank_demean'
+#  v2_zz1000:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - pre_close
+#        - open
+#        - close
+#        - volume
+#        - turover
+#      other:
+#    univ: 'zz1000'
+#    weight_converter: 'rank_demean'
+#  v3_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#        - pre_close
+#        - open
+#        - close
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#  v4_zz9999:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - pre_close
+#          - open
+#          - close
+#        other:
+#      univ: 'zz9999'
+#      weight_converter: 'rank_demean'
+#      window: 20
+  v5_zz9999_20d:
+      start_date: '2018-01-01'
+      end_date: '2020-12-31'
+      input_fields:
+        1min_agg:
+          - pre_close
+          - open
+          - close
+          - turover
+        other:
+      univ: 'zz9999'
+      weight_converter: 'rank_demean'
+      window: 20
+#  v5_zz1000_20d:
+#      start_date: '2018-01-01'
+#      end_date: '2020-12-31'
+#      input_fields:
+#        1min_agg:
+#          - pre_close
+#          - open
+#          - close
+#          - turover
+#        other:
+#      univ: 'zz1000'
+#      weight_converter: 'rank_demean'
+#      window: 20
+
+

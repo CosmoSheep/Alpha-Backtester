@@ -1,0 +1,47 @@
+alpha_name: 'amp_1'
+alpha_calculator: 'amp_1'
+configs:
+  20d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - high
+        - low
+        - close
+        - open
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20
+
+  5d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - high
+        - low
+        - close
+        - open
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+
+  100d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - high
+        - low
+        - close
+        - open
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 100

@@ -1,0 +1,13 @@
+alpha_name: 'vol_price_dist_corr'
+minute_alpha: True
+alpha_calculator: 'vol_price_dist_corr'
+configs:
+  fiducial:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    flip_sign: True
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:

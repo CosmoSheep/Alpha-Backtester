@@ -1,0 +1,36 @@
+alpha_name: 'vwap'
+alpha_calculator: 'vwap'
+configs:
+  zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    no_limit: True
+    input_fields:
+      1min_wap:
+        - vwap
+        - low
+        - high
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+#  zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_wap:
+#        - vwap
+#        - low
+#        - high
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  zz9999_v2:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_wap:
+#        - vwap
+#        - close
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:

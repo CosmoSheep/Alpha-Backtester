@@ -1,0 +1,42 @@
+alpha_name: 'net_flowin_rate'
+alpha_calculator: 'net_flowin_rate'
+configs:
+  zz9999_1d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      liq_agg:
+        - buy_vol
+        - sell_vol
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 1
+  zz9999_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      liq_agg:
+        - buy_vol
+        - sell_vol
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  zz9999_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      liq_agg:
+        - buy_vol
+        - sell_vol
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20

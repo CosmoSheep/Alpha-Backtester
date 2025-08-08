@@ -1,0 +1,12 @@
+alpha_name: 'alpha_009'
+alpha_calc: 'alpha_009'
+
+configs:
+  config1:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    univ: 'zz9999'
+    input_fields:
+      - close
+    weight_converter: 'rank_demean'
+    params: [5]

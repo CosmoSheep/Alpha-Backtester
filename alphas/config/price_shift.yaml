@@ -1,0 +1,59 @@
+alpha_name: 'price_shift'
+alpha_calculator: 'price_shift'
+configs:
+  zz9999_1d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+        - open
+        - high
+        - low
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 1
+  zz9999_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+        - open
+        - high
+        - low
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  zz9999_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+        - open
+        - high
+        - low
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20
+  zz9999_50d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+        - open
+        - high
+        - low
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 50

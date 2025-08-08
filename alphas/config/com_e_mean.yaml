@@ -1,0 +1,12 @@
+alpha_name: 'com_e_mean'
+minute_alpha: False
+alpha_calculator: 'com_e_mean'
+configs:
+  Gdy_Gux_e_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20

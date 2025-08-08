@@ -1,0 +1,25 @@
+alpha_name: 'resid_2'
+alpha_calculator: 'resid_2'
+configs:
+  200d_20d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      beta_window: 200
+      resid_std_window: 20
+#  v2_200d_20d_zz9999:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#      1min_agg:
+#      other:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      beta_window: 200
+#      resid_std_window: 20

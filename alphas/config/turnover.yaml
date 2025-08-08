@@ -1,0 +1,16 @@
+alpha_name: 'turnover'
+alpha_calculator: 'turnover'
+configs:
+  v1_zz9999_20d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+        - volume
+        - turover
+      other:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20

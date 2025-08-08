@@ -1,0 +1,40 @@
+alpha_name: 'vol_dist'
+minute_alpha: False
+alpha_calculator: 'alpha_mean'
+configs:
+  down_median_quantile_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_dist/down_median_quantile/zz9999'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  down_turover_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_dist/down_turover/zz9999'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  up_turover_median_quantile_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_dist/up_turover_median_quantile/zz9999'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  down_turover_median_quantile_5d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_dist/down_turover_median_quantile/zz9999'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5

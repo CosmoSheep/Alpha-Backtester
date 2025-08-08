@@ -1,0 +1,30 @@
+alpha_name: 'vol_price_dist_corr'
+alpha_calculator: 'alpha_mean'
+configs:
+  mean_5d:
+    start_date: '2018-01-09'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_price_dist_corr/fiducial/zz9999'
+    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 5
+  mean_20d:
+    start_date: '2018-01-09'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_price_dist_corr/fiducial/zz9999'
+    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 20
+  mean_100d:
+    start_date: '2018-01-09'
+    end_date: '2020-12-31'
+    path: '/fs/scratch/PCON0003/osu10670/quant/Data/processed/alpha/vol_price_dist_corr/fiducial/zz9999'
+    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 100

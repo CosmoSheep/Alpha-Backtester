@@ -1,0 +1,19 @@
+alpha_name: 'e_price_shift'
+alpha_calculator: 'e_price_shift'
+configs:
+  zz9999_1d:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - turover
+        - open
+        - high
+        - low
+      other:
+        - mkt_val
+      liq_agg:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 1

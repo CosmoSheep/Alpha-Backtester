@@ -1,0 +1,71 @@
+alpha_name: 'vol_price_corr_min'
+minute_alpha: True
+alpha_calculator: 'vol_price_corr_min'
+configs:
+#  shift_1_agg_1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      vol_shift: 1
+#      agg_window: 1
+#  shift_n1_agg_1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      vol_shift: -1
+#      agg_window: 1
+#  shift_0_agg_1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      vol_shift: 0
+#      agg_window: 1
+  shift_1_agg_5:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    value: 'volume'
+    flip_sign: False
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      vol_shift: 1
+      agg_window: 5
+#  shift_5_agg1:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    no_limit: False
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      vol_shift: 5
+#      agg_window: 1
+#  shift_1_agg_30:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    value: 'volume'
+#    flip_sign: True
+#    no_limit: False
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      vol_shift: 1
+#      agg_window: 30

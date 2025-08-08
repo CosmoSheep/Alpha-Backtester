@@ -1,0 +1,60 @@
+alpha_name: 'mkt_dev_corr'
+minute_alpha: True
+alpha_calculator: 'mkt_dev_corr'
+configs:
+#  fiducial:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  abs_ret:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  e_ret_corr:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#  vol:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+  z_score:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    flip_sign: True
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+# z_vol_corr:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+# z_v_ratio_corr:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    flip_sign: True
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:

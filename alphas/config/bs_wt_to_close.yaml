@@ -1,0 +1,20 @@
+alpha_name: 'bs_wt_to_close'
+minute_alpha: True
+alpha_calculator: 'bs_wt_to_close'
+configs:
+#  buy:
+#    start_date: '2018-01-01'
+#    end_date: '2020-12-31'
+#    input_fields:
+#    univ: 'zz9999'
+#    weight_converter: 'rank_demean'
+#    params:
+#      window:
+  sell:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window:

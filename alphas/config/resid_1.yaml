@@ -1,0 +1,15 @@
+alpha_name: 'resid_1'
+alpha_calculator: 'resid_1'
+configs:
+  200d_zz9999:
+    start_date: '2018-01-01'
+    end_date: '2020-12-31'
+    input_fields:
+      1min_agg:
+        - close
+      other:
+        - mkt_val
+    univ: 'zz9999'
+    weight_converter: 'rank_demean'
+    params:
+      window: 200
